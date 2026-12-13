@@ -204,9 +204,6 @@ rm -rf ~/.config/wsl-v2ray-proxy
 rm -rf ~/.local/state/wsl-v2ray-proxy
 ```
 
-Open a new WSL terminal to complete the removal.
----
-
 <p align="center">
   Made with ❤️ for the WSL community
   <br/>
