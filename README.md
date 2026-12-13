@@ -205,23 +205,6 @@ rm -rf ~/.local/state/wsl-v2ray-proxy
 ```
 
 Open a new WSL terminal to complete the removal.
-
-## 🤝 Contributing
-
-Contributions are welcome! ❤️
-
-If you have an idea, find a bug, or want to improve the project:
-
-- 🐛 Open an issue.
-- 💡 Suggest a feature.
-- 🔧 Submit a pull request.
-
-Let's make proxy management in WSL easier for everyone!
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
 ---
 
 <p align="center">
