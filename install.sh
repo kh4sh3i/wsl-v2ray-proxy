@@ -22,6 +22,21 @@ say "Installing Privoxy (required for SOCKS5-to-HTTP conversion)..."
 sudo apt-get update
 sudo apt-get install -y privoxy
 
+# Disable Ubuntu's default Privoxy service.
+# The WSL V2Ray Proxy monitor manages its own Privoxy instance.
+say "Disabling the default system Privoxy service..."
+
+if command -v systemctl >/dev/null 2>&1; then
+    sudo systemctl disable --now privoxy.service 2>/dev/null || true
+fi
+
+# Fallback for systems where systemd service management is unavailable.
+if command -v service >/dev/null 2>&1; then
+    sudo service privoxy stop 2>/dev/null || true
+fi
+
+say "Default Privoxy service disabled."
+
 mkdir -p "$BASE" "$STATE"
 touch "$BASHRC"
 cp -a "$BASHRC" "$BASHRC.backup.$(date +%Y%m%d-%H%M%S)"
